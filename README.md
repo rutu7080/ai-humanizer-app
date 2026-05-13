@@ -4,6 +4,9 @@ An AI-powered web application that converts AI-generated text into more natural,
 
 ---
 
+[LIVE ON](https://rutu7080-ai-humanizer-app.vercel.app)
+
+
 # Features
 
 * Humanize AI-generated text
